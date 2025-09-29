@@ -1,0 +1,29 @@
+
+@url=http://localhost:3000
+
+### GET tareas
+GET {{url}}/tareas
+
+
+### POST tarea
+POST {{url}}/tarea
+Content-Type: application/json
+
+{
+  "tipo_tarea": "estudiar"
+}
+
+### GET tarea por id
+GET {{url}}/tarea/7
+
+
+### PUT tarea por id
+PUT {{url}}/tarea/8
+Content-Type: application/json
+
+{
+  "estado": true
+}
+
+### DELETE tarea por id
+DELETE {{url}}/tarea/6
