@@ -1,0 +1,28 @@
+@url=http://localhost:3000
+
+### GET rectangulo todos
+GET {{url}}/rectangulos
+
+### POST rectangulo cargar
+POST {{url}}/rectangulo
+Content-Type: application/json
+
+{
+    "altura":-20,
+    "base": 10
+}
+
+### GET rectangulo por id
+GET {{url}}/rectangulo/1
+
+### PUT rectangulo actualizar
+PUT {{url}}/rectangulo/1
+Content-Type: application/json
+
+{
+    "altura":5,
+    "base": 10
+}
+
+### DELETE rectangulo  
+DELETE {{url}}/rectangulo/1
